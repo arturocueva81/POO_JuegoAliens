@@ -73,14 +73,14 @@ public class Alien {
 		System.out.println("------ ALIEN ------");
 		System.out.println(
 				"Tamaño: "+tamanio+
-				"Color: "+ color+
-				"Ojos: "+numeroOjos+
-				"Brazos: "+numeroBrazos+
-				"Pies: "+numeroPies+
-				"Precio Cuerpo: "+precioCuerpo+
-				"Precio Extremidad: "+precioExtremidad+
-				"Precio Ojo: "+precioExtremidad+
-				"PRECIO TOTAL: "+precioTotal
+				"; Color: "+ color+
+				"; Ojos: "+numeroOjos+
+				"; Brazos: "+numeroBrazos+
+				"; Pies: "+numeroPies+
+				"; Precio Cuerpo: "+precioCuerpo+
+				"; Precio Extremidad: "+precioExtremidad+
+				"; Precio Ojo: "+precioExtremidad+
+				"; PRECIO TOTAL: "+precioTotal
 				);
 		
 	}
