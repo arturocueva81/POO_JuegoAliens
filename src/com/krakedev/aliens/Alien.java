@@ -104,12 +104,6 @@ public class Alien {
 	    calcularPrecioTotal();
 	    return true;
 	}
-
-	//calcularPrecioTotal (privado)
-	private void calcularPrecioTotal() {
-	    int totalExtremidades = numeroBrazos + numeroPies;
-	    precioTotal = precioCuerpo + (totalExtremidades * precioExtremidad) + (numeroOjos * precioOjo);
-	}
 	
 	//Parte 8 OJOS
 	// agregarOjos
@@ -130,5 +124,12 @@ public class Alien {
 	    calcularPrecioTotal();
 	    return true;
 	}
+	
+	//Parte 9
+	//calcularPrecioTotal
+		private void calcularPrecioTotal() {
+		    int totalExtremidades = numeroBrazos + numeroPies;
+		    precioTotal = precioCuerpo + (totalExtremidades * precioExtremidad) + (numeroOjos * precioOjo);
+		}
     
 }
