@@ -83,5 +83,32 @@ public class Alien {
 				"; PRECIO TOTAL: "+precioTotal
 				);
 	}
+	
+	//Parte 7 Extremidades
+	//agregarBrazos
+	public boolean agregarBrazos(int cantidad) {
+	    if (numeroBrazos + numeroPies + cantidad > 10) {
+	        return false;
+	    }
+	    numeroBrazos += cantidad;
+	    calcularPrecioTotal();
+	    return true;
+	}
+
+	//agregarPiernas
+	public boolean agregarPiernas(int cantidad) {
+	    if (numeroBrazos + numeroPies + cantidad > 10) {
+	        return false;
+	    }
+	    numeroPies += cantidad;
+	    calcularPrecioTotal();
+	    return true;
+	}
+
+	//calcularPrecioTotal (privado)
+	private void calcularPrecioTotal() {
+	    int totalExtremidades = numeroBrazos + numeroPies;
+	    precioTotal = precioCuerpo + (totalExtremidades * precioExtremidad) + (numeroOjos * precioOjo);
+	}
     
 }
