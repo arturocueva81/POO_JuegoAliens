@@ -6,7 +6,7 @@ public class TestConstructores {
 
 	public static void main(String[] args) {
 		//Parte 5 Prueba de constructores
-		Alien alien1 = new Alien(15, "Verde");
+		Alien alien1 = new Alien(10, "Verde");
         alien1.imprimir();
 
         Alien alien2 = new Alien(2, "Rojo");

@@ -25,9 +25,9 @@ public class Alien {
     		this.tamanio=tamanio;
     	
     	//Calculo de precios
-    	this.precioCuerpo     = this.tamanio * 0.20;
+    	this.precioCuerpo = this.tamanio * 0.20;
         this.precioExtremidad = this.tamanio * 0.10;
-        this.precioOjo        = this.tamanio * 0.05;
+        this.precioOjo = this.tamanio * 0.05;
     }
 
 	//Parte 4 Metodos basicos
@@ -79,11 +79,9 @@ public class Alien {
 				"; Pies: "+numeroPies+
 				"; Precio Cuerpo: "+precioCuerpo+
 				"; Precio Extremidad: "+precioExtremidad+
-				"; Precio Ojo: "+precioExtremidad+
+				"; Precio Ojo: "+precioOjo+
 				"; PRECIO TOTAL: "+precioTotal
 				);
-		
 	}
-    
     
 }
