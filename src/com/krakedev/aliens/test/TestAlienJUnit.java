@@ -99,4 +99,50 @@ public class TestAlienJUnit {
      assertFalse(resultado);
      assertEquals(0, alien.getNumeroPies()); // no se agregó nada
  }
+ 
+//PARTE 8: OJOS
+//Caso válido
+@Test
+public void testAgregarOjosValido() {
+  Alien alien = new Alien(10, "Verde"); // máx 3 ojos
+  boolean resultado = alien.agregarOjos(2);
+  assertTrue(resultado);
+  assertEquals(2, alien.getNumeroOjos());
+}
+
+//Caso límite - exactamente el máximo
+@Test
+public void testAgregarOjosEnLimite() {
+  Alien alien = new Alien(10, "Verde"); // máx 3 ojos
+  boolean resultado = alien.agregarOjos(3);
+  assertTrue(resultado);
+  assertEquals(3, alien.getNumeroOjos());
+}
+
+//Caso inválido - excede el máximo
+@Test
+public void testAgregarOjosExcedeLimite() {
+  Alien alien = new Alien(10, "Verde"); // máx 3 ojos
+  boolean resultado = alien.agregarOjos(4);
+  assertFalse(resultado);
+  assertEquals(0, alien.getNumeroOjos()); // no se agregó nada
+}
+
+//Caso tamaño mediano (11-20) máx 5 ojos
+@Test
+public void testAgregarOjosTamanioMediano() {
+  Alien alien = new Alien(15, "Azul"); // máx 5 ojos
+  boolean resultado = alien.agregarOjos(5);
+  assertTrue(resultado);
+  assertEquals(5, alien.getNumeroOjos());
+}
+
+//Caso tamaño grande (21-30) máx 7 ojos
+@Test
+public void testAgregarOjosTamanioGrande() {
+  Alien alien = new Alien(25, "Rojo"); // máx 7 ojos
+  boolean resultado = alien.agregarOjos(7);
+  assertTrue(resultado);
+  assertEquals(7, alien.getNumeroOjos());
+}
 }

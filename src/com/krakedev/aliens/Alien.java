@@ -110,5 +110,25 @@ public class Alien {
 	    int totalExtremidades = numeroBrazos + numeroPies;
 	    precioTotal = precioCuerpo + (totalExtremidades * precioExtremidad) + (numeroOjos * precioOjo);
 	}
+	
+	//Parte 8 OJOS
+	// agregarOjos
+	public boolean agregarOjos(int cantidad) {
+	    int maxOjos;
+	    if (tamanio <= 10) {
+	        maxOjos = 3;
+	    } else if (tamanio <= 20) {
+	        maxOjos = 5;
+	    } else {
+	        maxOjos = 7;
+	    }
+
+	    if (numeroOjos + cantidad > maxOjos) {
+	        return false;
+	    }
+	    numeroOjos += cantidad;
+	    calcularPrecioTotal();
+	    return true;
+	}
     
 }
