@@ -29,4 +29,61 @@ public class Alien {
         this.precioExtremidad = this.tamanio * 0.10;
         this.precioOjo        = this.tamanio * 0.05;
     }
+
+	//Parte 4 Metodos basicos
+    //Crear getters sin setters
+    public int getTamanio() {
+		return tamanio;
+	}
+
+	public String getColor() {
+		return color;
+	}
+
+	public int getNumeroOjos() {
+		return numeroOjos;
+	}
+
+	public int getNumeroBrazos() {
+		return numeroBrazos;
+	}
+
+	public int getNumeroPies() {
+		return numeroPies;
+	}
+
+	public double getPrecioExtremidad() {
+		return precioExtremidad;
+	}
+
+	public double getPrecioOjo() {
+		return precioOjo;
+	}
+
+	public double getPrecioCuerpo() {
+		return precioCuerpo;
+	}
+
+	public double getPrecioTotal() {
+		return precioTotal;
+	}
+	
+	//metodo imprimir
+	public void imprimir() {
+		System.out.println("------ ALIEN ------");
+		System.out.println(
+				"Tamaño: "+tamanio+
+				"Color: "+ color+
+				"Ojos: "+numeroOjos+
+				"Brazos: "+numeroBrazos+
+				"Pies: "+numeroPies+
+				"Precio Cuerpo: "+precioCuerpo+
+				"Precio Extremidad: "+precioExtremidad+
+				"Precio Ojo: "+precioExtremidad+
+				"PRECIO TOTAL: "+precioTotal
+				);
+		
+	}
+    
+    
 }
